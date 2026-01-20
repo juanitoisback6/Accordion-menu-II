@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+* {
+   
+   background-color: rgb(0, 0, 0);
+  font-family: 'Pixelify Sans', sans-serif;
+  color: #ffffff;
+}
+
+#title{
+          text-align: center;
+}
+
+.container-FAQs{
+           
+           width: 100%; 
+          max-width: 900px; 
+          background: rgb(255, 255, 255); 
+          border-radius: 8px; 
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.687); 
+          overflow: hidden; 
+}
+
+.accordeon-content{
+          overflow: hidden;
+          max-height: 0px;
+          background: rgba(255, 255, 255, 0.886);
+          color: #000000;
+}
+
+.btnsFAQ{
+
+           background-color: #fff;
+    color: #444;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s;
+}
+
+.icon { 
+          transition: transform 0.3s; 
+          background-color: #ffffff;
+          color: #444;
+}
+.btnsFAQ.active .icon { 
+          transform: rotate(45deg); 
+}
+
+ 
